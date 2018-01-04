@@ -6,3 +6,4 @@ Welcome to the canoemarathonmanagement wiki!
 # Web Page Goals
 * Be able to query the database for an individual's results
 * Report up to date regional Hasler points totals for each region based on the database contents
+* Be able to show the full results for any race in the database (similar to legacy HTML page functionality)
