@@ -1,1 +1,8 @@
 Welcome to the canoemarathonmanagement wiki!
+
+# Database Goals
+* Create a database of historical results for canoe marathon racing
+* Be able to add results for the current season easily
+# Web Page Goals
+* Be able to query the database for an individual's results
+* Report up to date regional Hasler points totals for each region based on the database contents
